@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Gallery</title>
+   <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link href ="style.css" rel="stylesheet">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+<style>
+    body{
+        background-color: #1a1a1a;
+        color:#fff;
+        font-family:Arial,sans-serif;
+    }
+    
+    .heading{
+     text-align:center;
+    margin-bottom: 2rem;    
+    }
+     .heading h1{
+        margin-bottom:0.5rem;
+    }
+    .gallery{
+        display:grid;
+        grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+        gap:1rem;
+        padding:0 1rem;
+    }
+    .gallery img{
+        width:100%;
+        height:auto;
+        border-radius:8px;
+        transition:transform 0.3s,box-shadow 0.3s;
+        cursor:pointer;
+    }
+    .gallery img:hoover{
+        transform:scale(1.05);
+        box-shadow:0 10px 20px rgba(0,0,0,0.5);
+    }
+   
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="heading">
+            <h1 class="text-white text-center">Kodak Moments </h1>
+            <h5 class="text-light py-2 text-center">You don't take a picture you borrow it </h5>
+        </div>
+         <div class="row g-3"> <!-- g-3 creates a row with gutter (gap)between columns-->
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./About me.jpg" class="img-fluid rounded" alt="Sample Image 1">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./df32edd9-1546-41f6-875b-c73993c35b11.JPG" class="img-fluid rounded" alt="Bookclub">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./IMG_5783 (1).jpg" class="img-fluid rounded" alt="seychelles">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./Grand-Canyon-Hiking-Trips-and-Antelope-Canyon.jpg" class="img-fluid rounded" alt="Bookclub">
+    
+     </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./IMG_8736.jpg" class="img-fluid rounded" alt="mountains">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3"> <!--responsive column width. col-6 means 2 images per row on extra small mobile, col-md-4 means 3 images per row on medium/tablet, col-lg-3 means 4 images per row on large/desktop, img-fluid makes images scale to fit their container, and rounded gives images slightly rounded corners.-->
+      <img src="./89310.jpg" class="img-fluid rounded" alt="Grand Canyon">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./89315.jpg" class="img-fluid rounded" alt="Utah">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./khao-sok.jpg" class="img-fluid rounded" alt="Thailand National Park">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./marcin-kalinski-9u-TGFaFPwI-unsplash_FIN.jpg" class="img-fluid rounded" alt="Thailand">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./Drakensberg-mountains-South-Africa.webp" class="img-fluid rounded" alt="mountains">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./download (2).jpeg"class="img-fluid rounded" alt="savanna">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./download (3).jpeg" class="img-fluid rounded" alt="mountains">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./images (2).jpeg" class="img-fluid rounded" alt="mountains">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./About me.jpg" class="img-fluid rounded" alt="Sample Image 1">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./df32edd9-1546-41f6-875b-c73993c35b11.JPG" class="img-fluid rounded" alt="Bookclub">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./IMG_5783 (1).jpg" class="img-fluid rounded" alt="seychelles">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./Grand-Canyon-Hiking-Trips-and-Antelope-Canyon.jpg" class="img-fluid rounded" alt="Bookclub">
+    
+     </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./IMG_8736.jpg" class="img-fluid rounded" alt="mountains">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3"> <!--responsive column width. col-6 means 2 images per row on extra small mobile, col-md-4 means 3 images per row on medium/tablet, col-lg-3 means 4 images per row on large/desktop, img-fluid makes images scale to fit their container, and rounded gives images slightly rounded corners.-->
+      <img src="./89310.jpg" class="img-fluid rounded" alt="Grand Canyon">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./89315.jpg" class="img-fluid rounded" alt="Utah">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./khao-sok.jpg" class="img-fluid rounded" alt="Thailand National Park">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./marcin-kalinski-9u-TGFaFPwI-unsplash_FIN.jpg" class="img-fluid rounded" alt="Thailand">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./Drakensberg-mountains-South-Africa.webp" class="img-fluid rounded" alt="mountains">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./download (2).jpeg"class="img-fluid rounded" alt="savanna">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./download (3).jpeg" class="img-fluid rounded" alt="mountains">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./images (2).jpeg" class="img-fluid rounded" alt="mountains">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./About me.jpg" class="img-fluid rounded" alt="Sample Image 1">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./df32edd9-1546-41f6-875b-c73993c35b11.JPG" class="img-fluid rounded" alt="Bookclub">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./IMG_5783 (1).jpg" class="img-fluid rounded" alt="seychelles">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./Grand-Canyon-Hiking-Trips-and-Antelope-Canyon.jpg" class="img-fluid rounded" alt="Bookclub">
+    
+     </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./IMG_8736.jpg" class="img-fluid rounded" alt="mountains">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3"> <!--responsive column width. col-6 means 2 images per row on extra small mobile, col-md-4 means 3 images per row on medium/tablet, col-lg-3 means 4 images per row on large/desktop, img-fluid makes images scale to fit their container, and rounded gives images slightly rounded corners.-->
+      <img src="./89310.jpg" class="img-fluid rounded" alt="Grand Canyon">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./89315.jpg" class="img-fluid rounded" alt="Utah">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./khao-sok.jpg" class="img-fluid rounded" alt="Thailand National Park">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./marcin-kalinski-9u-TGFaFPwI-unsplash_FIN.jpg" class="img-fluid rounded" alt="Thailand">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./Drakensberg-mountains-South-Africa.webp" class="img-fluid rounded" alt="mountains">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./download (2).jpeg"class="img-fluid rounded" alt="savanna">
+    </div>
+     <div class="col-6 col-md-4 col-lg-3">
+      <img src="./download (3).jpeg" class="img-fluid rounded" alt="mountains">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="./images (2).jpeg" class="img-fluid rounded" alt="mountains">
+    </div>
+    <!-- Add more images here -->
+    </div>
+    </div>
+    <!-- Bootstrap JS (Bundle includes Popper + Offcanvas support) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>
